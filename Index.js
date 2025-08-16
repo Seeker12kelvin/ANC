@@ -67,7 +67,7 @@ threeCircle.addEventListener('mouseleave', function() {
 })
 
 threeCircle.addEventListener('click', function() {
-  window.scrollTo({top: '1560', behavior: "smooth"})
+  window.scrollTo({top: '1600', behavior: "smooth"})
 })
 
 fourCircle.addEventListener('mouseenter', function() {
@@ -78,6 +78,12 @@ fourCircle.addEventListener('mouseleave', function() {
   fourCircleWord.style.opacity = '0'
 })
 
-document.querySelector('ody').addEventListener('click', function(){
-  window.scrollTo({top: '0', behavior: 'smooth'})
+fourCircle.addEventListener('click', function() {
+  window.scrollTo({top: '2000', behavior: "smooth"})
 })
+
+const scrol = document.querySelector('body').scrollTo(1600)
+
+if ( scrol ) {
+  threeCircleWord.style.opacity = '1'
+}

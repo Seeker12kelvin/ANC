@@ -105,9 +105,15 @@ main {
   color: white;
   font-size: larger;
   font-weight: 100;
+  transition: 0.5s;
+  cursor: pointer;
 }
 
-.services, .team {
+.title button:hover {
+  background: #273B7B;
+}
+
+.services, .team, .articles {
   height: 500px;
   margin: 0;
   justify-content: space-evenly;
@@ -123,13 +129,13 @@ main {
   margin: 100px 0 0 0;
 }
 
-.services h3, .team h3, .clients h3 {
+.services h2, .team h2, .clients h2, .articles h2 {
   font-size: xx-large;
   letter-spacing: 1px;
   font-weight: 550;
 }
 
-.services h3, .services p, .team h3, .team p, .clients h3 {
+.services h2, .services p, .team h2, .team p, .clients h2 {
   color: #2F2E2E;
   line-height: 25px;
 }
@@ -141,20 +147,27 @@ main {
 }
 
 .services button, .team button, .clients button {
-  padding: 13px 38px;
-  width: 170px;
+  padding: 13px 33px;
+  width: 150px;
   margin: 50px auto;
   background-color: #C63F60;
   border: none;
   color: white;
   font-size: medium;
+  transition: 0.5s;
+}
+
+.services button:hover, .team button:hover, .clients button:hover {
+  border: 1px solid #C63F60;
+  background: transparent;
+  color: #C63F60;
 }
 
 button span {
   font-weight: 100;
 }
 
-.team {
+.team, .articles {
   background: #E1E7F7;
   margin: 0;
 }
@@ -164,12 +177,12 @@ button span {
 }
 
 .clients {
-  height: 400px;
-  padding: 50px 0;
+  height: 500px;
+  padding: 40px 0;
   display: flex;
 }
 
-.clients h3 {
+.clients h2, .articles h2 {
   letter-spacing: 5px;
 }
 
@@ -178,20 +191,21 @@ button span {
 }
 
 .clients div {
-  margin: auto;
-  width: 800px;
+  margin: 0 auto 0 250px;
+  width: 700px;
 }
 
 .clients div div {
   display: block;
   width: 800px;
-  margin: 20px 0 10px 0;
+  height: 150px;
+  margin: 30px auto 100px 0px;
 }
 
 .balls {
-  right: 50px;
+  right: 0;
   top: auto;
-  bottom: 50%;
+  bottom: 40%;
   left: auto;
   position: fixed;
   width: 150px;
@@ -214,4 +228,38 @@ button span {
 
 .circle:hover {
   background: #3B58B8;
+}
+
+.articles {
+  padding: 80px 100px;
+}
+
+.articles h2 {
+  margin-left: 150px;
+}
+
+.flex-box {
+  width: 1000px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 70px auto;
+}
+
+.box {
+  background: white;
+  width: 300px;
+  padding: 0 0 20px 0;
+}
+
+.box div {
+  padding: 30px 0px;
+  margin: 0 30px;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.5);
+}
+
+.box div h3 {
+  font-weight: 100;
+  font-size: large;
+  text-align: left;
 }
