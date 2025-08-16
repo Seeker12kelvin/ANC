@@ -1,0 +1,217 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  padding: 0;
+  height: 100vh;
+  max-height: 100%;
+  display: flex;
+  overscroll-behavior: none;
+  font-family: sans-serif;
+  position: relative;
+}
+
+header {
+  padding: 20px;
+  position: fixed;
+  background-color: white;
+}
+
+body, header, .title, .services, .team, .clients {
+  width: 100vw;
+  max-width: 100%;
+  margin: 0;
+}
+
+header, ul, .title, .services, .team {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+}
+
+header h2 {
+  margin: 0 65px 0 0;
+}
+
+header h2 span {
+  color: rgba(0, 0, 255, 0.456);
+}
+
+li {
+  letter-spacing: 1px;
+  font-size: small;
+  margin: 0 30px 0 0;
+}
+
+a {
+  margin: 0;
+}
+
+a, header h2 {
+  text-decoration: none;
+  color: #2F2E2E;
+  font-weight: 100;
+}
+
+a:hover{
+  color: rgb(39, 39, 247);
+}
+
+main {
+  background-image: url("download1.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  height: 85vh;
+  max-height: 100%;
+  width: 100vw;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.title {
+  padding: 0;
+  margin: 0;
+  height: 650px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  line-height: 85px;
+}
+
+.title h1 {
+  color: white;
+  font-size: 100px;
+}
+
+.title h3 {
+  color: white;
+  font-size: 30px;
+  letter-spacing: 1px;
+}
+
+.title button {
+  padding: 15px 18px;
+  width: 200px;
+  margin: 0 auto;
+  background-color: #C63F60;
+  border: none;
+  color: white;
+  font-size: larger;
+  font-weight: 100;
+}
+
+.services, .team {
+  height: 500px;
+  margin: 0;
+  justify-content: space-evenly;
+  padding: 0 200px;
+}
+
+.services img {
+  height: 250px;
+  margin: 0;
+}
+
+.services div, .team div {
+  margin: 100px 0 0 0;
+}
+
+.services h3, .team h3, .clients h3 {
+  font-size: xx-large;
+  letter-spacing: 1px;
+  font-weight: 550;
+}
+
+.services h3, .services p, .team h3, .team p, .clients h3 {
+  color: #2F2E2E;
+  line-height: 25px;
+}
+
+.services p, .team p {
+  font-weight: lighter;
+  margin-top: 40px;
+  letter-spacing: 1px;
+}
+
+.services button, .team button, .clients button {
+  padding: 13px 38px;
+  width: 170px;
+  margin: 50px auto;
+  background-color: #C63F60;
+  border: none;
+  color: white;
+  font-size: medium;
+}
+
+button span {
+  font-weight: 100;
+}
+
+.team {
+  background: #E1E7F7;
+  margin: 0;
+}
+
+.team img {
+  height: 250px;
+}
+
+.clients {
+  height: 400px;
+  padding: 50px 0;
+  display: flex;
+}
+
+.clients h3 {
+  letter-spacing: 5px;
+}
+
+.clients img {
+  margin: 0;
+}
+
+.clients div {
+  margin: auto;
+  width: 800px;
+}
+
+.clients div div {
+  display: block;
+  width: 800px;
+  margin: 20px 0 10px 0;
+}
+
+.balls {
+  right: 50px;
+  top: auto;
+  bottom: 50%;
+  left: auto;
+  position: fixed;
+  width: 150px;
+}
+
+.circle {
+  background: transparent;
+  border: 2px solid #3B58B8;
+  border-radius: 50%;
+  width: 12px;
+  height: 12px;
+  cursor: pointer;
+  transition: 0.5s;
+  margin-left: 10px;
+}
+
+.circle:focus {
+  background-color: #3B58B8;
+}
+
+.circle:hover {
+  background: #3B58B8;
+}
